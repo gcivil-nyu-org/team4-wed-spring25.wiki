@@ -1,5 +1,6 @@
 # High-Level Context Diagram
-
+  
+![Team 4 Context Diagram ](https://github.com/user-attachments/assets/51a8eeb6-eb37-4df9-86ac-acb779d5d778)
 
 # User Personas
 ## Registered Users
@@ -29,6 +30,21 @@ Admins can create, edit, or delete site-wide announcements, pin them, and notify
   
 Registered User Only:
 - As a user, I want to save my favorite parks so that I can quickly access them later.
+
+## Registered Users and Administrators
+### Account Registration
+- As a user/administrator, I want to be able to create an account using email username and password so that I can access personal features on the app
+- As a user/administrator, I want to be required to set a strong password to secure my account
+- As a user/administrator, I want to be able to create a unique username so that I can uniquely identify my profile and account
+- As a user/administrator, I alternatively want to be able to sign up using my Google account so I can register quickly without having to create a username and password
+- As a user/administrator, I want to be able to log in to my account using details provided during registration
+- As a user/administrator, I want to be able to reset my account via email if I forget my details
+
+Administrators Only:
+- As an administrator, when I create my account, I want to be able to indicate that I am creating an admin account for administrative purposes. 
+- As an administrator, I want my admin account to have admin privileges so that I can provide admin services to the app.
+- As an administrator, I want to be able to approve or deny new administrator account applications
+
 
 ## Registered Users
 
@@ -63,7 +79,7 @@ Registered User Only:
 - As a registered user, I want the option to report incidents anonymously so that I feel safe raising concerns.
 - As a registered user, I want to track the status of my report so that I know if action is being taken.
 
-### User/Pet Profile Creation 
+### Pet Profile Creation 
 - As a user, I want to be able to create a profile for myself so that I can record my personal information and engage with the community.
 - As a user, I want to be able to update my profile information so that I can keep my details accurate and up to date
 - As a user, I want to upload a profile picture so that other users can recognize and engage with me more easily
