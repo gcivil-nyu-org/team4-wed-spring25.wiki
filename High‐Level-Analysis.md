@@ -62,8 +62,6 @@ Registered User Only:
 - As a registered user, I want to upload images or videos as evidence so that my report is more credible.
 - As a registered user, I want the option to report incidents anonymously so that I feel safe raising concerns.
 - As a registered user, I want to track the status of my report so that I know if action is being taken.
-- As an admin, I want to review reported incidents so that I can take necessary actions such as issuing warnings, removing content, or notifying authorities.
-- As an admin, I want to send urgent alerts to all users about critical incidents so that they can take precautions.
 
 ### User/Pet Profile Creation 
 - As a user, I want to be able to create a profile for myself so that I can record my personal information and engage with the community.
@@ -102,4 +100,3 @@ Registered User Only:
 - As an admin, I want to create new park entries in the database so that users can access the most up-to-date information about dog-friendly parks.
 - As an admin, I want to edit existing park details, such as operating hours and amenities, so that users can rely on accurate park information.
 - As an admin, I want to delete outdated or duplicate park entries so that the app only displays valid data.
-
