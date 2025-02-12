@@ -1,6 +1,7 @@
 # High-Level Context Diagram
-  
-![Team 4 Context Diagram ](https://github.com/user-attachments/assets/51a8eeb6-eb37-4df9-86ac-acb779d5d778)
+
+![Team 4 Context Diagram ](https://github.com/user-attachments/assets/840bb580-ed94-4c9d-8053-bf1c2ad4f6e9)
+
 
 # User Personas
 ## Registered Users
