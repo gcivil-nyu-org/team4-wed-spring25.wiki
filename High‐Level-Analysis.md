@@ -49,7 +49,7 @@ Administrators Only:
 
 ## Registered Users
 
-### Dog Playdate and Meet-up Scheduling
+### Schedule Playdates
 - As a registered user, I want to create a playdate event by selecting a park, date, and time so that I can invite other dog owners.
 - As a registered user, I want to RSVP to scheduled playdates so that I can confirm my attendance and coordinate with others.
 - As a registered user, I want to browse upcoming playdates in parks near me so that I can join meetups that fit my schedule.
@@ -57,7 +57,7 @@ Administrators Only:
 - As a registered user, I want to receive notifications and reminders for upcoming playdates so that I don’t miss out.
 - As a registered user, I want to send messages to attendees of a playdate so that we can coordinate logistics.
 
-### Review and Comment Section/Feedback System
+### Review Parks
 - As a registered user, I want to leave reviews on parks, sharing my experiences with other dog owners.
 - As a registered user, I want to edit or delete my previous reviews so that I can update my experience if conditions change. 
 - As a registered user, I want to report inappropriate reviews or comments so that the platform remains respectful and useful.
@@ -67,20 +67,20 @@ Administrators Only:
 - As a registered user, I want to receive notifications when someone replies to my review or comment, so I can stay engaged in discussions.
 - As a registered user, I want to rate parks using a star system to help other users quickly assess park quality.
 
-### Chat Feature DM 
+### Message Users
 - As a user, I want to send direct messages to other users so that I can coordinate dog meetups.
 - As a user, I want to receive notifications when someone messages me so that I don’t miss important conversations.
 - As a user, I want to create group chats with multiple users so that I can organize group dog meet-ups at the park.
 - As a user, I want to block or report another user in the chat so that I can avoid inappropriate or harmful interactions.
 - As a user, I want to search for specific messages in my chat history so that I can find important information quickly.
 
-### Safety and Incident Reporting 
+### Report Incidents
 - As a registered user, I want to submit a report detailing the location, time, and nature of an incident so that admins and other users are aware.
 - As a registered user, I want to upload images or videos as evidence so that my report is more credible.
 - As a registered user, I want the option to report incidents anonymously so that I feel safe raising concerns.
 - As a registered user, I want to track the status of my report so that I know if action is being taken.
 
-### Pet Profile Creation 
+### Create Pet Profile
 - As a user, I want to be able to create a profile for myself so that I can record my personal information and engage with the community.
 - As a user, I want to be able to update my profile information so that I can keep my details accurate and up to date
 - As a user, I want to upload a profile picture so that other users can recognize and engage with me more easily
@@ -94,7 +94,7 @@ Administrators Only:
 
 ## Administrator
 
-### User Management 
+### Manage Users
 - As an administrator, I want to be able to temporarily suspend user accounts that violate community guidelines so that I can enforce policies without permanently removing users. 
 - As an administrator, I want to be able to permanently ban user accounts who repeatedly violate community guidelines so that I can prevent harmful behavior on the platform. 
 - As an administrator, I want to be able to send messages/warnings to users who violate guidelines so that I can give them an opportunity to correct their behaviors. 
@@ -113,7 +113,7 @@ Administrators Only:
 - As an administrator, I want to be able to pin announcements so that they remain visible to users
 - As an administrator, I want to be able to send notifications to users when an announcement is created/edited/manually removed so that users are immediately informed
 
-### Park Data Management 
+### Manage Park Data
 - As an admin, I want to create new park entries in the database so that users can access the most up-to-date information about dog-friendly parks.
 - As an admin, I want to edit existing park details, such as operating hours and amenities, so that users can rely on accurate park information.
 - As an admin, I want to delete outdated or duplicate park entries so that the app only displays valid data.
